@@ -1,1 +1,185 @@
-{"activity":{"activeMin":"Active minutes","activeNote":"of 60 min goal","calories":"Calories","caloriesNote":"active energy","steps":"Steps","stepsGoal":"of 10,000 goal","subtitle":"Today's movement at a glance","title":"Activity","weekSteps":"steps per day","weekly":"This week"},"app":{"demo":"Demo data","name":"Vivra","tagline":"Your health, in balance"},"body":{"current":"Current weight","goal":"Goal weight","logButton":"Save weight","logLabel":"Weight (kg)","logTitle":"Log weight","progress":"Progress to goal","saved":"Weight updated","subtitle":"Weight trend and goal progress","title":"Body","weekly":"This week"},"footer":{"note":"Demo data — values are examples, not medical advice."},"header":{"greeting":"Good morning","subtitle":"Here's how your body is doing today"},"heart":{"complete":"Complete","completed":"Completed","deep":"Deep","glasses":"glasses","goal":"Goal","light":"Light","markTaken":"Mark taken","nextTitle":"Up next","omega":"Omega-3","omegaNote":"1 capsule with dinner","rem":"REM","runName":"Easy 5 km","runNote":"Zone 2 · about 32 min","runTitle":"Next run","sleepScore":"Good sleep","sleepTitle":"Sleep","start":"Start","taken":"Taken","toGoal":"to goal","waterHint":"Tap a glass to add or remove it","waterTitle":"Water","weightTitle":"Weight"},"nav":{"activity":"Activity","body":"Body","heart":"Heart","routines":"Routines","sleep":"Sleep"},"routines":{"addButton":"Add","addPlaceholder":"Add a routine, e.g. Drink green tea","done":"done","faceColor":"Face color","faceStyle":"Face style","preview":"Live preview","styleClassic":"Classic","styleMinimal":"Minimal","styleSolar":"Solar","subtitle":"Small habits, every day","title":"Routines","watchDesc":"Customize your Vivra watch face and preview it live.","watchName":"Solar","watchTitle":"Watch face"},"sleep":{"bedtime":"Bedtime","deep":"Deep sleep","light":"Light sleep","logButton":"Save sleep","logLabel":"Hours slept","logTitle":"Log sleep","rem":"REM sleep","saved":"Sleep updated","subtitle":"Last night's rest, broken down","title":"Sleep","total":"Total sleep","wake":"Wake up"}}
+{
+  "nav": {
+    "links": [
+      "The app",
+      "Clinics",
+      "Coverage"
+    ],
+    "cta": "Get early access",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "Health records · Egypt",
+    "title": "Your test results, in one place, in Arabic.",
+    "line": "Vivra collects your lab results, prescriptions and appointments from clinics and labs across Egypt into one timeline, explains what each number means, and reminds you what is due next.",
+    "cta": "See the timeline",
+    "secondary": "For clinics",
+    "scroll": "Down",
+    "photoAlt": "A phone showing a health timeline beside a cup of tea"
+  },
+  "lede": {
+    "title": "A file that follows you between clinics.",
+    "body": "Most people in Cairo keep results as photos in a phone gallery and paper in a drawer. Vivra pulls them from the lab's own system when the lab is connected, or reads the PDF when it is not, and keeps a single timeline you can hand to any doctor.",
+    "meta": [
+      {
+        "label": "Labs connected",
+        "value": "38"
+      },
+      {
+        "label": "Record types",
+        "value": "6"
+      },
+      {
+        "label": "Languages",
+        "value": "Arabic, English"
+      },
+      {
+        "label": "Price",
+        "value": "Free"
+      }
+    ]
+  },
+  "rows": {
+    "eyebrow": "The app",
+    "title": "Four things it does",
+    "items": [
+      {
+        "n": "01",
+        "title": "Results arrive on their own",
+        "body": "When your lab is connected, the result lands in Vivra the moment it is released. Otherwise forward the PDF and it is read, with the numbers extracted.",
+        "photoAlt": "A lab report being scanned on a phone"
+      },
+      {
+        "n": "02",
+        "title": "Every number has a sentence",
+        "body": "Not a diagnosis: a plain explanation of the range, what the test measures, and which questions to ask. Reviewed by two doctors on our side.",
+        "photoAlt": "A person reading results on a phone"
+      },
+      {
+        "n": "03",
+        "title": "The trend, not the snapshot",
+        "body": "One result is noise. Vivra plots the same test across years, so a cholesterol number means something against your own history.",
+        "photoAlt": "A chart on a phone screen"
+      },
+      {
+        "n": "04",
+        "title": "What is due next",
+        "body": "A reminder for the repeat test, the vaccination, the follow-up your doctor asked for. Nothing else is pushed to you.",
+        "photoAlt": "A calendar reminder on a phone"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "38",
+        "label": "Labs connected"
+      },
+      {
+        "value": "1",
+        "label": "Timeline per person"
+      },
+      {
+        "value": "2",
+        "label": "Languages"
+      },
+      {
+        "value": "0",
+        "label": "Cost to patients"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "In use",
+    "title": "Screens people actually open",
+    "items": [
+      {
+        "caption": "Timeline"
+      },
+      {
+        "caption": "One result explained"
+      },
+      {
+        "caption": "Trend across years"
+      },
+      {
+        "caption": "Share with a doctor"
+      }
+    ]
+  },
+  "quote": {
+    "text": "I changed doctors and did not have to explain three years of results from memory. I handed over a link and it was all there.",
+    "attribution": "Nour El-Din",
+    "role": "Patient, Cairo"
+  },
+  "cta": {
+    "eyebrow": "Early access",
+    "title": "Join the list, or bring your clinic",
+    "body": "Patients get early access as labs come online in their city. Clinics can connect their lab system and give patients the timeline directly.",
+    "bullets": [
+      "Free for patients",
+      "Your data is not sold",
+      "Export or delete at any time"
+    ],
+    "note": "Vivra is not a diagnosis and does not replace a doctor."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Patient or clinic, and your city",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Patient, Cairo",
+    "submit": "Request access",
+    "success": "You are on the list. We write when your city goes live.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Vivra collects lab results, prescriptions and appointments into one timeline in Arabic and English, and explains what each number means.",
+    "columns": [
+      {
+        "title": "Patients",
+        "links": [
+          "The timeline",
+          "Explanations",
+          "Reminders",
+          "Privacy"
+        ]
+      },
+      {
+        "title": "Clinics",
+        "links": [
+          "Connect a lab",
+          "For doctors",
+          "Pricing",
+          "Contact"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Security",
+          "Terms",
+          "Press"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Vivra, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "VIVRA — Your test results, in one place, in Arabic.",
+    "description": ""
+  }
+}
